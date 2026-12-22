@@ -1,0 +1,75 @@
+Dispositivo: cuda
+TRAIN: 250 parejas
+VALIDATION: 50 parejas
+TEST: 50 parejas
+Datos cargados correctamente.
+
+========== FASE 1 ==========
+EMBEDDING | Epoch 1/20 | Train: 0.1732 | Val: 0.1872
+Mejor modelo de la fase actualizado.
+Mejor modelo global guardado.
+EMBEDDING | Epoch 2/20 | Train: 0.1423 | Val: 0.1804
+Mejor modelo de la fase actualizado.
+Mejor modelo global guardado.
+EMBEDDING | Epoch 3/20 | Train: 0.1208 | Val: 0.1770
+Mejor modelo de la fase actualizado.
+Mejor modelo global guardado.
+EMBEDDING | Epoch 4/20 | Train: 0.1070 | Val: 0.1726
+Mejor modelo de la fase actualizado.
+Mejor modelo global guardado.
+EMBEDDING | Epoch 5/20 | Train: 0.0977 | Val: 0.1702
+Mejor modelo de la fase actualizado.
+Mejor modelo global guardado.
+EMBEDDING | Epoch 6/20 | Train: 0.0875 | Val: 0.1702
+Mejor modelo de la fase actualizado.
+Mejor modelo global guardado.
+EMBEDDING | Epoch 7/20 | Train: 0.0761 | Val: 0.1693
+Mejor modelo de la fase actualizado.
+Mejor modelo global guardado.
+EMBEDDING | Epoch 8/20 | Train: 0.0726 | Val: 0.1667
+Mejor modelo de la fase actualizado.
+Mejor modelo global guardado.
+EMBEDDING | Epoch 9/20 | Train: 0.0649 | Val: 0.1665
+Mejor modelo de la fase actualizado.
+Mejor modelo global guardado.
+EMBEDDING | Epoch 10/20 | Train: 0.0622 | Val: 0.1634
+Mejor modelo de la fase actualizado.
+Mejor modelo global guardado.
+EMBEDDING | Epoch 11/20 | Train: 0.0558 | Val: 0.1660
+EMBEDDING | Epoch 12/20 | Train: 0.0519 | Val: 0.1643
+EMBEDDING | Epoch 13/20 | Train: 0.0486 | Val: 0.1638
+EMBEDDING | Epoch 14/20 | Train: 0.0467 | Val: 0.1650
+EMBEDDING | Epoch 15/20 | Train: 0.0436 | Val: 0.1596
+Mejor modelo de la fase actualizado.
+Mejor modelo global guardado.
+EMBEDDING | Epoch 16/20 | Train: 0.0424 | Val: 0.1631
+EMBEDDING | Epoch 17/20 | Train: 0.0371 | Val: 0.1631
+EMBEDDING | Epoch 18/20 | Train: 0.0373 | Val: 0.1630
+EMBEDDING | Epoch 19/20 | Train: 0.0334 | Val: 0.1667
+EMBEDDING | Epoch 20/20 | Train: 0.0332 | Val: 0.1671
+Early stopping.
+Mejor validation loss de EMBEDDING: 0.1596
+
+========== FASE 2 ==========
+FINE-TUNING | Epoch 1/10 | Train: 0.0473 | Val: 0.1616
+Mejor modelo de la fase actualizado.
+FINE-TUNING | Epoch 2/10 | Train: 0.0440 | Val: 0.1648
+FINE-TUNING | Epoch 3/10 | Train: 0.0362 | Val: 0.1687
+FINE-TUNING | Epoch 4/10 | Train: 0.0362 | Val: 0.1719
+FINE-TUNING | Epoch 5/10 | Train: 0.0341 | Val: 0.1724
+FINE-TUNING | Epoch 6/10 | Train: 0.0295 | Val: 0.1707
+Early stopping.
+Mejor validation loss de FINE-TUNING: 0.1616
+Mejor modelo global recuperado correctamente.
+
+========== CALIBRACIÓN ==========
+Mejor F1 en validación: 0.717948717948718
+Umbral seleccionado: 0.29
+Calibrador guardado correctamente.
+
+========== ENTRENAMIENTO FINALIZADO ==========
+Mejor validation loss: 0.15963487446308136
+Umbral seleccionado: 0.29
+Modelo guardado en: modelos
+Calibrador guardado en: modelos
+Curvas guardadas en: resultados

@@ -1,0 +1,32 @@
+Dispositivo: cuda
+Modelo y calibrador cargados correctamente.
+
+========== RESULTADOS TEST ==========
+Accuracy:  0.5800
+Precision: 0.2759
+Recall:    1.0000
+F1-score:  0.4324
+ROC-AUC:   0.8155
+              precision    recall  f1-score   support
+
+         0.0       1.00      0.50      0.67        42
+         1.0       0.28      1.00      0.43         8
+
+    accuracy                           0.58        50
+   macro avg       0.64      0.75      0.55        50
+weighted avg       0.88      0.58      0.63        50
+
+
+========== COMPARACION TEMPLARIA ==========
+   Bandera  Distancia  Similitud_calibrada
+ Finlandia   0.445749            39.593656
+Inglaterra   0.473083            38.589391
+    Genova   0.480641            38.313394
+  Islandia   0.535395            36.337157
+ Dinamarca   0.596401            34.188594
+     Suiza   0.678960            31.382439
+    Grecia   0.705394            30.510802
+    Suecia   0.838045            26.351295
+
+========== EVALUACION FINALIZADA ==========
+Resultados guardados en: resultados
